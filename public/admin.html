@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Админ-панель — Yura Games</title><link rel="stylesheet" href="/style.css"></head>
+<body><header class="topbar"><a class="brand" href="/">YURA<span>GAMES</span></a><a class="admin-link" href="/">На сайт</a></header>
+<main class="admin-main"><div class="eyebrow">ЗАКРЫТЫЙ ДОСТУП</div><h1>Панель администратора</h1><p class="muted">Публиковать и удалять игры может только владелец сайта.</p>
+<section id="login-panel" class="panel"><h2>Вход</h2><form id="login-form"><label>Пароль администратора<input name="password" type="password" required autocomplete="current-password"></label><button class="primary" type="submit">Войти</button></form></section>
+<section id="upload-panel" class="panel" hidden><div class="section-head"><h2>Добавить игру</h2><button id="logout" class="secondary">Выйти</button></div>
+<form id="upload-form"><label>Название игры<input name="title" value="Last Dream" required maxlength="80"></label><label>Версия<input name="version" placeholder="Например, 2.1" required maxlength="40"></label><label>Описание<textarea name="description" rows="4" placeholder="Описание игры и обновления"></textarea></label><label>APK-файл<input name="apk" type="file" accept=".apk,application/vnd.android.package-archive" required></label><button class="primary" type="submit">Опубликовать игру</button></form>
+<h2 class="manage-title">Опубликованные игры</h2><div id="admin-games"></div></section><p id="message" class="message" role="status"></p></main><script src="/admin.js"></script></body></html>
