@@ -1,10 +1,11 @@
 {
   "name": "yura-games",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Yura Games public game download site with private admin uploads",
+  "description": "Yura Games public game download site with private admin uploads via GitHub Releases",
   "main": "server.js",
   "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
   "dependencies": {
     "express": "^4.21.2",
     "express-session": "^1.18.1",
